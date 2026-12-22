@@ -5,5 +5,5 @@ description = "Notebooks for my blog"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "jupyterlab>=4.6.7"
+    "jupyterlab>=4.7.0"
 ]
